@@ -1,0 +1,195 @@
+/* =========================================================
+ESTILOS GENERALES
+========================================================= */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #305264;
+    margin: 0;
+    padding: 0;
+    color: #222;
+}
+
+/* =========================================================
+HEADER
+========================================================= */
+
+.main-header {
+    background-color: #062C43;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    margin-bottom: 35px;
+}
+
+.main-header h1 {
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+}
+
+.main-header p {
+    margin: 20px auto 40px;
+    font-size: 1.2rem;
+    max-width: 750px;
+}
+
+/* =========================================================
+NAVEGACIÓN CV
+========================================================= */
+
+.cv-nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.cv-btn {
+    padding: 10px 22px;
+    border: 2px solid #4FD1C5;
+    border-radius: 30px;
+    background-color: transparent;
+    color: #4FD1C5;
+    font-weight: bold;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.cv-btn:hover {
+    background-color: #4FD1C5;
+    color: #062C43;
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+CONTENEDOR PRINCIPAL CV
+========================================================= */
+
+.container {
+    width: 85%;
+    margin: 40px auto;
+    background: white;
+    display: flex;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+/* =========================================================
+COLUMNA IZQUIERDA
+========================================================= */
+
+.left-column {
+    background: #003049;
+    width: 35%;
+    padding: 30px 20px;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-img {
+    width: 150px;
+    border-radius: 15%;
+    margin: 20px 0;
+    border: 4px solid white;
+}
+
+.subtitulo {
+    margin-top: -5px;
+    font-size: 14px;
+}
+
+.datos-title {
+    color: #4FC3F7;
+    margin-top: 25px;
+    font-size: 18px;
+}
+
+.email {
+    color: #4FC3F7;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.email:hover {
+    color: #2ddd06;
+    text-decoration: underline;
+}
+
+/* =========================================================
+COLUMNA DERECHA
+========================================================= */
+
+.right-column {
+    width: 65%;
+    padding: 40px;
+}
+
+.right-column h2 {
+    font-size: 22px;
+    margin: 25px 0 10px;
+    color: #003049;
+}
+
+.right-column h3 {
+    font-size: 18px;
+    margin-top: 20px;
+    color: #056896;
+}
+
+.right-column p {
+    margin-bottom: 10px;
+    line-height: 1.8;
+}
+
+.right-column ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.right-column ul li {
+    margin-bottom: 5px;
+}
+
+/* =========================================================
+REDES SOCIALES
+========================================================= */
+
+.personal-social {
+    background: #003049;
+    text-align: center;
+    padding: 20px;
+    margin-top: 35px;
+}
+
+.personal-social p {
+    color: white;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.personal-social img {
+    width: 50px;
+    height: 50px;
+    margin: 0 12px;
+    transition: 0.3s ease;
+}
+
+.personal-social img:hover {
+    filter: drop-shadow(0 0 8px #16cf1c);
+}
+
+/* =========================================================
+FOOTER
+========================================================= */
+
+.copy {
+    text-align: center;
+    margin: 25px 0;
+    font-size: 1.1rem;
+    color: #dfeeff;
+    opacity: 0.85;
+}

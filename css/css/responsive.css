@@ -1,0 +1,130 @@
+/* =========================================================
+   ESTILOS RESPONSIVOS
+========================================================= */
+
+/* ============================
+   TABLETS (pantallas medianas)
+   max-width: 992px
+============================ */
+@media (max-width: 992px) {
+
+    .container {
+        flex-direction: column;
+        width: 90%;
+        padding: 20px;
+    }
+
+    .left-column, 
+    .right-column {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .profile-img {
+        width: 160px;
+    }
+
+    .cv-nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .cv-btn {
+        padding: 10px 20px;
+        font-size: 1rem;
+    }
+}
+
+/* ============================
+   CELULARES GRANDES
+   max-width: 768px
+============================ */
+@media (max-width: 768px) {
+
+    .main-header h1 {
+        font-size: 1.9rem;
+    }
+
+    .main-header p {
+        font-size: 1rem;
+    }
+
+    .left-column h1 {
+        font-size: 1.6rem;
+    }
+
+    .subtitulo {
+        font-size: 0.95rem;
+    }
+
+    .cv-btn {
+        font-size: 0.85rem;
+        padding: 8px 16px;
+    }
+
+    .right-column h2 {
+        font-size: 1.25rem;
+    }
+
+    .right-column h3 {
+        font-size: 1.05rem;
+    }
+
+    .right-column p,
+    .right-column ul {
+        font-size: 0.9rem;
+    }
+
+    .profile-img {
+        width: 150px;
+    }
+}
+
+/* ============================
+   CELULARES PEQUEÑOS
+   max-width: 480px
+============================ */
+@media (max-width: 480px) {
+
+    .container {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .profile-img {
+        width: 130px;
+    }
+
+    /* Navegación CV apilada */
+    .cv-nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .cv-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Texto más compacto */
+    .right-column p {
+        font-size: 0.9rem;
+        line-height: 1.6;
+    }
+
+    .right-column h2 {
+        font-size: 1.1rem;
+    }
+
+    /* Redes sociales compactas */
+    .personal-social img {
+        width: 35px;
+        height: 35px;
+    }
+
+    footer p {
+        font-size: 0.9rem;
+    }
+}
+
+
